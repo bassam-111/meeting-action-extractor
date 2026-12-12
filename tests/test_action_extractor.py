@@ -17,3 +17,11 @@ def test_extract_actions_from_sample_notes():
     assert actions[1]["priority"] == "High"
     assert actions[4]["priority"] == "Low"
     assert actions[5]["owner"] == "Unassigned"
+
+
+def test_yearless_date_uses_current_year_not_2026():
+    from action_extractor import find_due_date
+    from datetime import date
+    assert find_due_date("Call Ali by Nov 12", year=2027) == "2027-11-12"
+    assert find_due_date("Call Ali by Nov 12") == f"{date.today().year}-11-12"
+    assert find_due_date("Call Ali by Nov 31", year=2027) == ""

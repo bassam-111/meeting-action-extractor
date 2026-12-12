@@ -21,6 +21,7 @@ import argparse
 import csv
 import re
 import sys
+from datetime import date as _date
 from pathlib import Path
 
 MONTHS = {
@@ -44,8 +45,12 @@ DMY_RE = re.compile(r"\b(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})\b")
 MD_RE = re.compile(r"\b([A-Za-z]{3,9})\s+(\d{1,2})\b")
 
 
-def find_due_date(text: str) -> str:
-    """Return a due date as YYYY-MM-DD, or '' if none is found."""
+def find_due_date(text: str, year: int | None = None) -> str:
+    """Return a due date as YYYY-MM-DD, or '' if none is found.
+
+    A date with no year uses the current year — never a hardcoded year.
+    """
+    current_year = year if year is not None else _date.today().year
     m = ISO_DATE_RE.search(text)
     if m:
         return m.group(1)
@@ -58,8 +63,12 @@ def find_due_date(text: str) -> str:
     if m:
         month = MONTHS.get(m.group(1)[:3].lower())
         if month:
-            # No year given: assume the current meeting year (2026 in sample).
-            return f"2026-{month:02d}-{int(m.group(2)):02d}"
+            day = int(m.group(2))
+            try:
+                _date(current_year, month, day)
+            except ValueError:
+                return ""
+            return f"{current_year}-{month:02d}-{day:02d}"
     return ""
 
 
