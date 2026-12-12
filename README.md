@@ -65,3 +65,11 @@ The generated `actions.md` / `actions.csv` in this folder are that sample run.
 2026-11-03: ran on `sample_notes.txt`; all assertions passed — 6 actions
 extracted, owners, due dates, and priorities correct (urgent vendor follow-up
 correctly flagged High, low-priority archive correctly flagged Low).
+
+## Tests
+
+2 tests in `tests/`. Run:
+
+```bash
+python -m pytest -q
+```
