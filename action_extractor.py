@@ -8,7 +8,7 @@ Recognised patterns (each on its own line):
   - "- [ ] ..." / "* [ ] ..."  (checkbox task)
   - "TODO: ..." / "Action: ..." / "Action item: ..."
   - "... - @Name ..." / "... (Owner: Name)" / "... - Owner: Name"
-  - Due dates: "by 2026-11-10", "due 10 Nov 2026", "by Nov 10"
+  - Due dates: "by 2027-01-19", "due 19 Jan 2027", "by Jan 21"
   - Priority hints: "urgent", "ASAP", "blocker" -> High;
     "low priority" -> Low; otherwise Medium.
 

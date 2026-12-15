@@ -10,8 +10,8 @@ and "who is actually doing what, by when?"
 
 - **Task** — from checkbox lines (`- [ ] ...`), `TODO:` lines, and `Action:` lines
 - **Owner** — from `@Name` or `Owner: Name` markers (otherwise "Unassigned")
-- **Due date** — normalised to `YYYY-MM-DD` from `2026-11-06`, `10 Nov 2026`,
-  or `Nov 10` style dates (otherwise "No date")
+- **Due date** — normalised to `YYYY-MM-DD` from `2027-01-15`, `19 Jan 2027`,
+  or `Jan 21` style dates (otherwise "No date")
 - **Priority** — High if the line says urgent / ASAP / blocker / critical,
   Low for "low priority", otherwise Medium
 
@@ -42,10 +42,10 @@ Running it on the included `sample_notes.txt` (a weekly operations sync):
 
 ```
 Found 6 action item(s).
-1. [Medium] Share the updated onboarding checklist with the client success team — Ayesha (due: 2026-11-06)
-2. [High] Follow up with the vendor on the delayed API access — Haroon (due: 2026-11-10)
-3. [Medium] Draft the November operations summary — Bassam (due: 2026-11-12)
-4. [Medium] Confirm the December shift rota with HR — Ayesha (due: No date)
+1. [Medium] Share the updated onboarding checklist with the client success team — Ayesha (due: 2027-01-15)
+2. [High] Follow up with the vendor on the delayed API access — Haroon (due: 2027-01-19)
+3. [Medium] Draft the January operations summary — Bassam (due: 2027-01-21)
+4. [Medium] Confirm the February shift rota with HR — Ayesha (due: No date)
 5. [Low] Archive last quarter's closed tickets — Unassigned (due: No date)
 6. [Medium] Book the client review call for next week — Unassigned (due: No date)
 Wrote actions.md and actions.csv
@@ -68,7 +68,7 @@ correctly flagged High, low-priority archive correctly flagged Low).
 
 ## Tests
 
-2 tests in `tests/`. Run:
+5 tests in `tests/`. Run:
 
 ```bash
 python -m pytest -q

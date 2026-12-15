@@ -1,4 +1,4 @@
-Weekly Operations Sync — 3 Nov 2026
+Weekly Operations Sync — 12 Jan 2027
 
 Attendees: Bassam, Ayesha, Haroon
 
@@ -7,9 +7,9 @@ Updates:
 - Two SLA breaches last week were caused by late vendor replies.
 
 Action items:
-- [ ] Share the updated onboarding checklist with the client success team - @Ayesha by 2026-11-06
-- [ ] Follow up with the vendor on the delayed API access - @Haroon by 10 Nov 2026 (urgent)
-- [ ] Draft the November operations summary - @Bassam by Nov 12
-TODO: Confirm the December shift rota with HR - Owner: Ayesha
+- [ ] Share the updated onboarding checklist with the client success team - @Ayesha by 2027-01-15
+- [ ] Follow up with the vendor on the delayed API access - @Haroon by 19 Jan 2027 (urgent)
+- [ ] Draft the January operations summary - @Bassam by 21 Jan 2027
+TODO: Confirm the February shift rota with HR - Owner: Ayesha
 Action: Archive last quarter's closed tickets - low priority
 - [ ] Book the client review call for next week
